@@ -1,4 +1,4 @@
-const APP_GROUP_IDENTIFIER = 'group.com.voicekeyboard.shared';
+const APP_GROUP_IDENTIFIER = 'group.com.codybontecou.voicekeyboard.shared';
 
 export default {
   expo: {
@@ -17,7 +17,7 @@ export default {
     },
     ios: {
       supportsTablet: true,
-      bundleIdentifier: 'com.voicekeyboard.app',
+      bundleIdentifier: 'com.codybontecou.voicekeyboard',
       infoPlist: {
         NSMicrophoneUsageDescription:
           'Voice Keyboard needs microphone access to transcribe your speech to text using on-device AI.',
@@ -31,7 +31,7 @@ export default {
         foregroundImage: './assets/adaptive-icon.png',
         backgroundColor: '#1a1a2e',
       },
-      package: 'com.voicekeyboard.app',
+      package: 'com.codybontecou.voicekeyboard',
       permissions: [
         'android.permission.RECORD_AUDIO',
         'android.permission.FOREGROUND_SERVICE',

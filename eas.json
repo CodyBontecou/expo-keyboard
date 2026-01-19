@@ -10,11 +10,11 @@
       "distribution": "internal",
       "ios": {
         "simulator": false,
-        "resourceClass": "m-medium"
+        "resourceClass": "m-medium",
+        "credentialsSource": "remote"
       },
       "android": {
-        "buildType": "apk",
-        "gradleCommand": ":app:assembleDebug"
+        "buildType": "apk"
       },
       "env": {
         "EXPO_PUBLIC_ENVIRONMENT": "development"
@@ -42,6 +42,15 @@
         "EXPO_PUBLIC_ENVIRONMENT": "preview"
       }
     },
+    "testflight": {
+      "distribution": "store",
+      "ios": {
+        "resourceClass": "m-medium"
+      },
+      "env": {
+        "EXPO_PUBLIC_ENVIRONMENT": "production"
+      }
+    },
     "production": {
       "autoIncrement": true,
       "ios": {
@@ -57,6 +66,11 @@
   },
   "submit": {
     "production": {
+      "ios": {
+        "ascApiKeyId": "7ZLQ98Z2PK",
+        "ascApiKeyIssuerId": "6c3b3640-c6bf-40a9-b6e5-57cda2c7776e",
+        "ascApiKeyPath": "/home/exedev/AuthKey_7ZLQ98Z2PK.p8"
+      },
       "android": {
         "track": "internal"
       }

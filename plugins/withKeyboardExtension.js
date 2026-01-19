@@ -8,7 +8,7 @@ const path = require('path');
 const fs = require('fs');
 
 const KEYBOARD_EXTENSION_TARGET_NAME = 'VoiceKeyboardExtension';
-const APP_GROUP_ID = 'group.com.voicekeyboard.shared';
+const APP_GROUP_ID = 'group.com.codybontecou.voicekeyboard.shared';
 
 /**
  * Expo Config Plugin to add an iOS Keyboard Extension

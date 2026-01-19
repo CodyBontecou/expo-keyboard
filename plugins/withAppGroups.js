@@ -1,6 +1,6 @@
 const { withEntitlementsPlist, withInfoPlist } = require('@expo/config-plugins');
 
-const APP_GROUP_ID = 'group.com.voicekeyboard.shared';
+const APP_GROUP_ID = 'group.com.codybontecou.voicekeyboard.shared';
 
 /**
  * Expo Config Plugin to add App Groups capability for iOS
